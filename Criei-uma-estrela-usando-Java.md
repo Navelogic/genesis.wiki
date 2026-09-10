@@ -70,7 +70,7 @@ private static final double[] SPECTRAL_TYPE_WEIGHTS = {
 };
 ```
 
-Esse mesmo problema poderia aparecer se eu gerasse massa, raio e temperatura de forma independente, teria a situação de estrela impossível, que é algo que eu não entendi muito bem mas vou estudar mais sobre.
+Esse mesmo problema poderia aparecer se eu gerasse massa, raio e temperatura de forma independente, teria a situação de [estrela impossível](https://g1.globo.com/ciencia-e-saude/noticia/2020/06/24/a-descoberta-da-estrela-impossivel-que-vai-mudar-a-astronomia.ghtml), que é algo que eu não entendi muito bem mas vou estudar mais sobre.
 
 > Só um ponto que eu preciso deixar claro antes de você continuar vendo o código: tem muita simplificação no código. Afinal de contas, eu não sei tudo que precisa para gerar uma estrela. Não saberia calcular átomo por átomo para chegar no resultado correto.
 > 
