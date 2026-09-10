@@ -368,7 +368,7 @@ Essa é a razão pela qual a luminosidade não precisa ser sorteada. Dadas as pr
 
 ## E para que serve saber a luminosidade?
 
-Com a luminosidade em mãos, dá para calcular a zona habitável. Novamente utilizei IA para entender a aproximação derivada do trabalho de Kasting, Whitmire & Reynolds *"[Habitable Zones around Main Sequence Stars](https://arxiv.org/pdf/1404.5292)”*, que aparentemente é o paper fundador dessa área na astronomia moderna. Para entender o conceito lendo em português, usei a [Wikipédia em português sobre Zona Habitável](https://pt.wikipedia.org/wiki/Zona_habit%C3%A1vel) e a dissertação *Determinação da zona habitável de exoplanetas* (UNESP):
+Com a luminosidade em mãos, dá para calcular a zona habitável. Novamente utilizei IA para entender a aproximação derivada do trabalho de Kasting, Whitmire & Reynolds *"[Habitable Zones around Main Sequence Stars](https://arxiv.org/pdf/1404.5292)”*, que aparentemente é o paper fundador dessa área na astronomia moderna. Para entender o conceito lendo em português, usei a [Wikipédia em português sobre Zona Habitável](https://pt.wikipedia.org/wiki/Zona_habit%C3%A1vel) e a dissertação [*Determinação da zona habitável de exoplanetas* (UNESP)](https://repositorio.unesp.br/server/api/core/bitstreams/46b1f5d5-ffd4-4762-b3e5-1dfe7bd8b7f0/content):
 
 ```
 d_interno (UA) = √(L / 1.1)
